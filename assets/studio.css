@@ -8,9 +8,9 @@
   --line: #24242b;
   --text: #f4f4fa;
   --mut: #aeb3c6;
-  --a: #167aff;
-  --b: #36e6ed;
-  --c: #b52eff;
+  --a: #006dff;
+  --b: #b52eff;
+  --c: #00d5ff;
   --ink: #000000;
   --panel-radius: 17px;
   --display-font: "Space Grotesk", system-ui, sans-serif;
@@ -21,7 +21,7 @@ p { text-wrap: pretty; }
 h1, h2, h3 { font-family: var(--display-font); }
 h2 { font-size: clamp(1.518rem, 3.956cqw, 2.576rem); line-height: 1.08; text-wrap: balance; }
 h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-wrap: balance; }
-.grad { background-image: linear-gradient(105deg, #167aff, #36e6ed 48%, #b52eff); }
+.grad { background-image: linear-gradient(105deg, #006dff, #b52eff 48%, #00d5ff); }
 .mono { color: var(--b); letter-spacing: .09em; }
 .head, .intro { margin-bottom: clamp(1rem, 3cqw, 1.85rem); }
 .head .mono { margin-bottom: .65rem; }
@@ -51,7 +51,7 @@ h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-w
 #overview .eh-wordmark-top { margin-bottom: 0; }
 #overview .btns { justify-content: center; margin-top: .65rem; }
 .btn { border-radius: 10px; min-height: 44px; font-weight: 600; line-height: 1.25; }
-.btn.main { box-shadow: 0 6px 22px #167aff22; }
+.btn.main { box-shadow: 0 6px 22px #006dff22; }
 .btn:hover { border-color: var(--a); }
 .btn.main:hover { background: #438fff; }
 
