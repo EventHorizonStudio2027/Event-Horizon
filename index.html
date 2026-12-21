@@ -284,8 +284,18 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 /* Keep the original cosmic artwork and animated rings in a single coordinate system. */
 .bh{opacity:1}
 .bh-animation{position:absolute;inset:0;opacity:.48}
-/* Only the circular ring is resized: original mask, color, motion and horizontal ring are unchanged. */
-.bh .ring:not(.two){inset:22.5%}
+/* Preserve the circular inner edge while increasing its opaque band from 12 to 15 gradient points (+25%). */
+.bh .ring:not(.two){
+  inset:22.5%;
+  -webkit-mask:radial-gradient(circle,transparent 50%,#000 52%,#000 67%,transparent 72%);
+  mask:radial-gradient(circle,transparent 50%,#000 52%,#000 67%,transparent 72%);
+}
+/* Match the photographed disk's near-horizontal slope and longer major axis; preserve its original pitch, colors, and timing. */
+.bh .ring.two{transform:rotate(6deg) scaleX(1.3) rotateX(72deg)}
+@keyframes spin2{
+  from{transform:rotate(6deg) scaleX(1.3) rotateX(72deg) rotate(0)}
+  to{transform:rotate(6deg) scaleX(1.3) rotateX(72deg) rotate(-360deg)}
+}
 .bh::after{
   content:"";
   position:absolute;
