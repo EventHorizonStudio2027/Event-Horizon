@@ -1,17 +1,17 @@
 /* Studio theme and layouts. The main column is the sizing reference when the rail opens. */
 :root {
-  --bg: #090a0f;
-  --surface: #11131b;
-  --surface-raised: #171a24;
-  --glass: #11131b;
-  --glass2: #1b1e29;
-  --line: #2a2d39;
+  --bg: #000000;
+  --surface: #050506;
+  --surface-raised: #0b0b0e;
+  --glass: #050506;
+  --glass2: #0d0d10;
+  --line: #24242b;
   --text: #f4f4fa;
   --mut: #aeb3c6;
-  --a: #78bfff;
+  --a: #167aff;
   --b: #36e6ed;
-  --c: #b18aff;
-  --ink: #080d17;
+  --c: #b52eff;
+  --ink: #000000;
   --panel-radius: 17px;
   --display-font: "Space Grotesk", system-ui, sans-serif;
 }
@@ -21,7 +21,7 @@ p { text-wrap: pretty; }
 h1, h2, h3 { font-family: var(--display-font); }
 h2 { font-size: clamp(1.518rem, 3.956cqw, 2.576rem); line-height: 1.08; text-wrap: balance; }
 h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-wrap: balance; }
-.grad { background-image: linear-gradient(105deg, #78bfff, #36e6ed 48%, #b18aff); }
+.grad { background-image: linear-gradient(105deg, #167aff, #36e6ed 48%, #b52eff); }
 .mono { color: var(--b); letter-spacing: .09em; }
 .head, .intro { margin-bottom: clamp(1rem, 3cqw, 1.85rem); }
 .head .mono { margin-bottom: .65rem; }
@@ -37,7 +37,7 @@ h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-w
 .page > section + section:not(#cinematic-showcase, #studio) { border-top: 1px solid var(--line); }
 
 .rail {
-  background: #10121a;
+  background: #050506;
   border-color: var(--line);
   box-shadow: 0 8px 28px #0004;
 }
@@ -51,9 +51,9 @@ h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-w
 #overview .eh-wordmark-top { margin-bottom: 0; }
 #overview .btns { justify-content: center; margin-top: .65rem; }
 .btn { border-radius: 10px; min-height: 44px; font-weight: 600; line-height: 1.25; }
-.btn.main { box-shadow: 0 6px 22px #78bfff22; }
+.btn.main { box-shadow: 0 6px 22px #167aff22; }
 .btn:hover { border-color: var(--a); }
-.btn.main:hover { background: #a5d6ff; }
+.btn.main:hover { background: #438fff; }
 
 .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: 12px; }
 .stat { background: var(--surface); padding: clamp(.35rem, 1.15cqw, .7rem) clamp(.2rem, 1.4cqw, .85rem); }
@@ -74,7 +74,7 @@ h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-w
   align-items: center;
   border: 1px solid var(--line);
   border-radius: var(--panel-radius);
-  background: radial-gradient(ellipse at top left, #1d1a2b, transparent 72%), var(--surface);
+  background: radial-gradient(ellipse at top left, #110a19, transparent 72%), var(--surface);
 }
 #cinematic-showcase h2 { margin: 0 0 .35rem; font-size: clamp(1.15rem, 3.22cqw, 1.978rem); }
 .eh-cinema-copy p { margin: 0; color: var(--mut); font-size: clamp(0.782rem, 1.472cqw, 0.92rem); }
@@ -136,9 +136,9 @@ h3 { font-size: clamp(0.9476rem, 1.702cqw, 1.1776rem); line-height: 1.22; text-w
 .tabs button { min-height: 44px; }
 .spec, .gh, .cta { min-width: 0; }
 .spec .spec-name { align-items: center; flex-wrap: wrap; }
-#channels .live-stream-card { background: linear-gradient(145deg, #17213a, var(--surface) 70%); }
+#channels .live-stream-card { background: linear-gradient(145deg, #10101b, var(--surface) 70%); }
 #channels .stream-label { margin: .7rem 0 0; }
-.cta { padding: clamp(1.05rem, 4.4cqw, 2.6rem); background: linear-gradient(130deg, #201b30, var(--surface) 80%); }
+.cta { padding: clamp(1.05rem, 4.4cqw, 2.6rem); background: linear-gradient(130deg, #100919, var(--surface) 80%); }
 .cta .btn { max-width: 100%; overflow-wrap: anywhere; }
 .foot { margin-top: clamp(2rem, 5cqw, 4rem); }
 

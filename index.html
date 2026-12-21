@@ -8,13 +8,13 @@
 <meta content="Zero Horizon Studios: home of New Clear Gaming, New Clear Reactions and the fantasy MMORPG Fate’s Passage." name="description"/>
 <meta content="Zero Horizon Studios" property="og:title"/>
 <meta content="Games, media, apps and custom software from an independent studio." property="og:description"/>
-<meta content="#05060b" name="theme-color"/>
+<meta content="#000000" name="theme-color"/>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#05060b;--glass:rgba(255,255,255,.035);--glass2:rgba(255,255,255,.07);--line:rgba(255,255,255,.09);--text:#f2f4fa;--mut:#8d96b3;--a:#78bfff;--b:#36e6ed;--c:#b18aff;--ink:#05060b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#000000;--glass:rgba(255,255,255,.035);--glass2:rgba(255,255,255,.07);--line:rgba(255,255,255,.09);--text:#f2f4fa;--mut:#8d96b3;--a:#167aff;--b:#36e6ed;--c:#b52eff;--ink:#000000;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f5fb;--glass:rgba(255,255,255,.75);--glass2:rgba(255,255,255,.95);--line:rgba(15,20,50,.1);--text:#0c1128;--mut:#505a7e;--a:#195cbd;--b:#087a88;--c:#5a45d8;--ink:#fff;--ga:#1d70da;--gb:#009cae;--gc:#6a55f0;color-scheme:light}}
 :root[data-theme="dark"]{color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit}
@@ -48,7 +48,7 @@ body:has(#rail[data-expanded]){--rail-width:clamp(132px,36.3vw,246.4px)}
   max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 2 * var(--rail-inset));
   overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
   display:flex;flex-direction:column;gap:3px;padding:8px 5px;
-  border:1px solid var(--line);border-radius:16px;background:#101119;
+  border:1px solid var(--line);border-radius:16px;background:#080809;
 }
 .rail > *{flex:none}
 .rail :is(summary,button,a){
@@ -212,7 +212,7 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 .mapwin:fullscreen .mw-body{flex:1;aspect-ratio:auto;max-height:none}
 .mw-bar{display:flex;align-items:center;gap:1rem;padding:.65rem 1rem;background:var(--glass2);border-bottom:1px solid var(--line);color:var(--text);backdrop-filter:blur(14px)}
 .mw-bar .dots{display:flex;gap:.4rem}.mw-bar .dots i{width:11px;height:11px;border-radius:50%;background:var(--line)}
-.mw-bar .dots i:first-child{background:#ff6b6b}.mw-bar .dots i:nth-child(2){background:#78bfff}.mw-bar .dots i:nth-child(3){background:#36e6ed}
+.mw-bar .dots i:first-child{background:#ff6b6b}.mw-bar .dots i:nth-child(2){background:#167aff}.mw-bar .dots i:nth-child(3){background:#36e6ed}
 .mw-title{font:500 0.782rem "Space Grotesk",sans-serif;flex:1;text-align:center;color:var(--mut)}
 .mw-bar button{font:500 0.736rem Inter,sans-serif;color:var(--text);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;cursor:pointer;transition:border-color .2s}
 .mw-bar button:hover{border-color:var(--b)}
@@ -276,7 +276,7 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 </style>
 <style>
 #channels .live-stream-card{border-color:rgba(255,179,71,.38);background:linear-gradient(145deg,rgba(255,179,71,.09),var(--glass) 62%)}
-#channels .stream-label{display:block;margin:0 0 .65rem;color:#78bfff}
+#channels .stream-label{display:block;margin:0 0 .65rem;color:#167aff}
 .fates-trailer{width:min(100%,57.2rem);margin:1.5rem auto 2rem}
 .fates-trailer h3{margin:0 0 .65rem}
 .fates-trailer video{display:block;width:100%;aspect-ratio:1176/720;object-fit:contain;background:#000;border:1px solid var(--line);border-radius:14px}
@@ -296,7 +296,7 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
   -webkit-mask-image:radial-gradient(ellipse closest-side,black 58%,rgba(0,0,0,.55) 78%,transparent 100%);
   mask-image:radial-gradient(ellipse closest-side,black 58%,rgba(0,0,0,.55) 78%,transparent 100%);
 }
-.aurora::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 90% 75% at 50% 50%,transparent 57%,#05060b 100%)}
+.aurora::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 90% 75% at 50% 50%,transparent 57%,#000000 100%)}
 </style><style id="eh-centered-wordmark-only">
 #overview .eh-wordmark-top{width:100%;display:flex;align-items:center;justify-content:center;margin:0 auto clamp(12px,2vw,26px);padding:clamp(10px,2vw,24px) 8px 0;box-sizing:border-box;pointer-events:none;}
 #overview .eh-wordmark-top img{display:block;width:min(100%,960px);height:auto;aspect-ratio:3 / 1;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.55));}
@@ -308,7 +308,7 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
   display:block;width:min(calc(100% + 4px),80px);height:auto;aspect-ratio:1;
   align-self:center;margin:3px 0 10px;object-fit:cover;
   border:1px solid rgba(255,255,255,.14);border-radius:12px;
-  outline:1px solid rgba(120,191,255,.38);outline-offset:2px;
+  outline:1px solid rgba(22,122,255,.38);outline-offset:2px;
   animation:eh-logo-bounce 2.8s ease-in-out infinite alternate;
 }
 @keyframes eh-logo-bounce{to{transform:translateY(5px)}}
@@ -337,11 +337,11 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 .spec-name{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
 .spec .spec-emblem{width:clamp(32px,5vw,48px);height:auto;min-height:0;object-fit:contain;border:0;border-radius:0;flex:none}
 </style>
-<link rel="stylesheet" href="assets/studio.css?v=zhs-rebrand-v1"/>
+<link rel="stylesheet" href="assets/studio.css?v=zhs-rebrand-v2"/>
 <style>
 #cinematic-showcase {
-  background: radial-gradient(ellipse at 73% 54%, #17213a, #131827 49%, #10111f 83%);
-  border-color: #313c57;
+  background: radial-gradient(ellipse at 73% 54%, #10101b, #0a0a0e 49%, #050507 83%);
+  border-color: #282834;
 }
 #cinematic-showcase .eh-cinema-copy {
   justify-self: end;
@@ -357,7 +357,7 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
   background: var(--a);
 }
 #cinematic-showcase video {
-  border-color: #465986;
+  border-color: #303044;
   box-shadow: 0 0 0 2px #0f1014, 0 10px 24px #0007;
 }
 #showcase-sound { margin-top: .85rem; padding: .5rem .85rem; }
@@ -637,10 +637,10 @@ body:has(#game-image-viewer[open]) { overflow: hidden; }
 <style id="zhs-brand-preview">
 /* Temporary typography-based branding until the approved logo artwork is selected. */
 #overview .zhs-wordmark{flex-direction:column;gap:.4em;text-align:center;padding:clamp(22px,5cqw,58px) 4px clamp(12px,2cqw,24px);font-size:clamp(1.54rem,7.2cqw,5.2rem);letter-spacing:.035em;text-transform:uppercase;line-height:1.02}
-.zhs-wordmark>span:first-child{background:linear-gradient(180deg,#f6f8ff 10%,#78bfff 48%,#36e6ed 68%,#b18aff 98%);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #78bfff33)}
+.zhs-wordmark>span:first-child{background:linear-gradient(180deg,#f6f8ff 10%,#167aff 48%,#36e6ed 68%,#b52eff 98%);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #167aff33)}
 .zhs-wordmark .zhs-wordmark-studios{font-family:Inter,system-ui,sans-serif;font-size:.32em;letter-spacing:.35em;color:#ccd5e7;padding-left:.35em}
-.zhs-rail-brand{position:relative;display:grid;place-items:center;align-self:center;isolation:isolate;width:min(100%,76px);aspect-ratio:1;margin:3px 0 10px;border-radius:12px;background:#080b13;overflow:hidden}
-.zhs-rail-orbit{position:absolute;inset:11%;border-radius:50%;background:conic-gradient(from 205deg,#78bfff,#36e6ed,#b18aff,#78bfff);mask:radial-gradient(circle,transparent 53%,#000 55%,#000 72%,transparent 74%);filter:drop-shadow(0 0 4px #78bfff)}
+.zhs-rail-brand{position:relative;display:grid;place-items:center;align-self:center;isolation:isolate;width:min(100%,76px);aspect-ratio:1;margin:3px 0 10px;border-radius:12px;background:#000000;overflow:hidden}
+.zhs-rail-orbit{position:absolute;inset:11%;border-radius:50%;background:conic-gradient(from 205deg,#167aff,#36e6ed,#b52eff,#167aff);mask:radial-gradient(circle,transparent 53%,#000 55%,#000 72%,transparent 74%);filter:drop-shadow(0 0 4px #167aff)}
 .zhs-rail-initials{position:relative;font:700 clamp(.55rem,1.25vw,.8rem)/1 "Space Grotesk",sans-serif;letter-spacing:.04em;color:#f2f4fa}
 .aurora::before{background:none}
 </style>
