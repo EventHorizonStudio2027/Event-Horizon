@@ -283,18 +283,12 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 </style><style id="eh-nebula-background-addition">
 /* Keep the original cosmic artwork and animated rings in a single coordinate system. */
 .bh{opacity:1}
-.bh-animation{position:absolute;inset:0;z-index:1;opacity:.50;mix-blend-mode:screen}
- /* Match the smaller lensing ring to the original artwork's photon-ring radius. */
-.bh .ring:not(.two){inset:17.5%;-webkit-mask:radial-gradient(circle,transparent 53%,#000 55%,#000 59%,transparent 61%);mask:radial-gradient(circle,transparent 53%,#000 55%,#000 59%,transparent 61%);filter:blur(.55px)}
- /* The artwork is rotated 30deg; its accretion disk now runs slightly downward to the right. */
-.bh .ring.two{inset:-1%;transform:rotate(3deg) rotateX(79deg);-webkit-mask:radial-gradient(circle,transparent 53%,#000 55%,#000 59%,transparent 61%);mask:radial-gradient(circle,transparent 53%,#000 55%,#000 59%,transparent 61%);filter:blur(.75px)}
-.bh .glow{-webkit-mask-image:radial-gradient(circle,transparent 27%,#000 44%,#000 63%,transparent 83%);mask-image:radial-gradient(circle,transparent 27%,#000 44%,#000 63%,transparent 83%)}
-.bh .core{display:none}
-@keyframes spin2{from{transform:rotate(3deg) rotateX(79deg) rotate(0)}to{transform:rotate(3deg) rotateX(79deg) rotate(-360deg)}}
+.bh-animation{position:absolute;inset:0;opacity:.48}
+/* Only the circular ring is resized: original mask, color, motion and horizontal ring are unchanged. */
+.bh .ring:not(.two){inset:22.5%}
 .bh::after{
   content:"";
   position:absolute;
-  z-index:0;
   top:50%;
   left:50%;
   width:calc(var(--hole-size) * 1.45);
