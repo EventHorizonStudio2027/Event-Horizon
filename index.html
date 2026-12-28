@@ -276,6 +276,11 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 </style>
 <style>
 #channels .live-stream-card{border-color:rgba(255,179,71,.38);background:linear-gradient(145deg,rgba(255,179,71,.09),var(--glass) 62%)}
+#channels #horizon-series{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:1.1rem;padding:clamp(1.1rem,3.2vw,1.8rem);min-width:0;border-color:color-mix(in srgb,var(--c) 38%,var(--line));background:radial-gradient(ellipse at 95% 15%,rgba(0,109,255,.14),transparent 58%),linear-gradient(115deg,rgba(181,46,255,.075),var(--glass) 60%)}
+#horizon-series .horizon-series-copy{flex:1 1 18rem;min-width:0}
+#horizon-series h3{font-size:clamp(1.8rem,4.5vw,2.9rem);margin:.65rem 0 .55rem;width:fit-content}
+#horizon-series .horizon-series-signoff{margin-top:.75rem;color:var(--text);font-style:italic}
+#horizon-series .horizon-series-status{border-color:color-mix(in srgb,var(--c) 50%,transparent);color:var(--c);white-space:nowrap}
 #channels .stream-label{display:block;margin:0 0 .65rem;color:#006dff}
 .fates-trailer{width:min(100%,57.2rem);margin:1.5rem auto 2rem}
 .fates-trailer h3{margin:0 0 .65rem}
@@ -733,6 +738,7 @@ body:has(#game-image-viewer[open]) { overflow: hidden; }
 <a href="#channels">Media overview</a>
 <a href="#new-clear-gaming">New Clear Gaming</a>
 <a href="#new-clear-reactions">New Clear Reactions</a>
+<a href="#horizon-series">HorizoN</a>
 </div>
 </details>
 <a aria-label="Community and support" href="#community"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.5-3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 11.5h6"/></svg><span class="rail-label">Community</span></a>
@@ -984,7 +990,7 @@ Your browser does not support embedded video.
 </div>
 </section>
 <section id="channels">
-<div class="head rv"><span class="mono">Media</span><h2>Live streaming <span class="grad">and reactions.</span></h2></div>
+<div class="head rv"><span class="mono">Media</span><h2>Live streaming, reactions <span class="grad">and original series.</span></h2></div>
 <div class="g2">
 <div class="card rv live-stream-card" id="new-clear-gaming"><div class="ico" aria-hidden="true">🎮</div><span class="mono stream-label">Live gameplay &amp; development</span><h3>New Clear Gaming</h3><p>Watch us play games and build them live. Join us for gameplay sessions and live looks at how Zero Horizon Studios makes its games and tools.</p>
 <div class="stream-platforms">
@@ -1004,6 +1010,15 @@ Your browser does not support embedded video.
 <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5596ff"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</li>
 </ul>
 </div></div>
+<article class="card rv" id="horizon-series" aria-labelledby="horizon-series-title">
+  <div class="horizon-series-copy">
+    <span class="mono">Original animated series</span>
+    <h3 id="horizon-series-title" class="grad">HorizoN</h3>
+    <p>Explore the strangest real discoveries in space with HorizoN, from our solar system to the farthest reaches of the universe.</p>
+    <p class="horizon-series-signoff">Keep your eyes and mind open, traveler. It’s weird out here!</p>
+  </div>
+  <span class="tag horizon-series-status">Coming soon</span>
+</article>
 </div>
 </section>
 <section id="community">
@@ -1037,7 +1052,7 @@ Your browser does not support embedded video.
 <footer class="foot">
 <div><b>Zero Horizon Studios</b><p>Games, media, apps and custom software from an independent studio.</p></div>
 <div><h4>Studio</h4><a href="#studio">About</a><a href="#game">Fate’s Passage</a><a href="#games">More games</a><a href="#apps">Apps</a></div>
-<div><h4>Media</h4><a href="#channels">New Clear Gaming</a><a href="#channels">New Clear Reactions</a></div>
+<div><h4>Media</h4><a href="#channels">New Clear Gaming</a><a href="#channels">New Clear Reactions</a><a href="#horizon-series">HorizoN</a></div>
 <div><h4>Work with us</h4><a href="#build">Services</a><a href="mailto:EventHorizon@EventHorizonStudios.com">Email us</a><a href="#top">Back to top ↑</a></div>
 <div class="legal"><span>© 2026 Zero Horizon Studios. All rights reserved.</span><span>Games · Media · Apps · Software</span></div>
 </footer>
