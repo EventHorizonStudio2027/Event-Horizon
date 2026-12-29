@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Zero Horizon Studios — Games, media, apps and custom software</title>
-<meta content="Zero Horizon Studios: home of New Clear Gaming, New Clear Reactions and the fantasy MMORPG Fate’s Passage." name="description"/>
+<meta content="Zero Horizon Studios: home of HorizoN, New Clear Gaming, New Clear Reactions and the fantasy MMORPG Fate’s Passage." name="description"/>
 <meta content="Zero Horizon Studios" property="og:title"/>
 <meta content="Games, media, apps and custom software from an independent studio." property="og:description"/>
 <meta content="#000000" name="theme-color"/>
@@ -276,11 +276,27 @@ footer{padding:4rem 0 3rem;color:var(--mut);font-size:0.782rem;display:flex;just
 </style>
 <style>
 #channels .live-stream-card{border-color:rgba(255,179,71,.38);background:linear-gradient(145deg,rgba(255,179,71,.09),var(--glass) 62%)}
-#channels #horizon-series{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:1.1rem;padding:clamp(1.1rem,3.2vw,1.8rem);min-width:0;border-color:color-mix(in srgb,var(--c) 38%,var(--line));background:radial-gradient(ellipse at 95% 15%,rgba(0,109,255,.14),transparent 58%),linear-gradient(115deg,rgba(181,46,255,.075),var(--glass) 60%)}
-#horizon-series .horizon-series-copy{flex:1 1 18rem;min-width:0}
-#horizon-series h3{font-size:clamp(1.8rem,4.5vw,2.9rem);margin:.65rem 0 .55rem;width:fit-content}
-#horizon-series .horizon-series-signoff{margin-top:.75rem;color:var(--text);font-style:italic}
-#horizon-series .horizon-series-status{border-color:color-mix(in srgb,var(--c) 50%,transparent);color:var(--c);white-space:nowrap}
+/* HorizoN channel showcase */
+#channels .horizon-feature{position:relative;isolation:isolate;overflow:hidden;margin:0 0 1.4rem;border:1px solid rgba(0,213,255,.45);border-radius:24px;background:#070a17;color:#f2f4fa;box-shadow:0 12px 48px rgba(0,109,255,.12);min-width:0}
+#channels .horizon-feature::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 16% 100%,rgba(181,46,255,.22),transparent 60%),radial-gradient(ellipse at 90% 35%,rgba(0,213,255,.14),transparent 60%);animation:horizon-ambient 8s ease-in-out infinite alternate}
+#channels .horizon-feature-visual{position:relative;margin:0;overflow:hidden;background:#02040d;border-bottom:1px solid rgba(0,213,255,.35)}
+#channels .horizon-feature-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+#channels .horizon-feature-body{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:clamp(1.2rem,4vw,3rem);padding:clamp(1.2rem,3.8vw,2.65rem)}
+#channels .horizon-feature-copy{min-width:0}
+#channels .horizon-feature-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-bottom:1rem}
+#channels .horizon-feature-kicker .mono{color:#83e9ff}
+#channels .horizon-feature-kicker .horizon-series-status{color:#83e9ff;border:1px solid rgba(0,213,255,.43);background:rgba(0,213,255,.06);white-space:nowrap}
+#channels #horizon-series-title{font-size:clamp(1.4rem,3.2vw,2.25rem);margin:0 0 1rem;line-height:1.19;letter-spacing:-.035em}
+#channels #horizon-series-title span{color:#83e9ff}
+#channels .horizon-feature p{color:#ccd4e8;max-width:none;margin:0 0 .85rem;font-size:.95rem;line-height:1.7}
+#channels .horizon-feature p:last-child{margin-bottom:0}
+#channels .horizon-feature-aside{min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:1.15rem 0 1.15rem clamp(1rem,3vw,2rem);border-left:1px solid rgba(0,213,255,.32)}
+#channels .horizon-feature-aside .horizon-format{font:600 clamp(1.15rem,2.5vw,1.55rem)/1.3 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;color:#f2f4fa}
+#channels .horizon-feature-aside .horizon-series-signoff{margin-top:.45rem;color:#83e9ff;font-style:italic}
+#channels .horizon-feature-aside .horizon-credit{font-size:.72rem;letter-spacing:.1em;color:#b5c0d1;text-transform:uppercase;margin-top:.8rem}
+@keyframes horizon-ambient{0%{opacity:.55;transform:scale(1)}100%{opacity:1;transform:scale(1.05)}}
+@media(max-width:760px){#channels .horizon-feature{border-radius:18px}#channels .horizon-feature-body{grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.05rem}#channels .horizon-feature-aside{border-left:0;border-top:1px solid rgba(0,213,255,.32);padding:1rem 0 0}#channels .horizon-feature p{font-size:.88rem}#channels .horizon-feature-kicker{gap:.45rem}}
+@media(prefers-reduced-motion:reduce){#channels .horizon-feature::before{animation:none;transform:none;opacity:1}}
 #channels .stream-label{display:block;margin:0 0 .65rem;color:#006dff}
 .fates-trailer{width:min(100%,57.2rem);margin:1.5rem auto 2rem}
 .fates-trailer h3{margin:0 0 .65rem}
@@ -721,24 +737,24 @@ body:has(#game-image-viewer[open]) { overflow: hidden; }
 </div>
 </details>
 <details name="site-navigation">
-<summary aria-label="Games" data-section="games"><svg viewbox="0 0 24 24"><rect height="11" rx="4" width="18" x="3" y="7"></rect><path d="M8 10v5M5.5 12.5h5M16 11h.01M18 14h.01"></path></svg><span class="rail-label">Games</span></summary>
+<summary aria-label="Channels" data-section="channels"><svg viewbox="0 0 24 24"><rect height="12" rx="2" width="18" x="3" y="5"></rect><path d="M8 21h8M12 17v4"></path></svg><span class="rail-label">Channels</span></summary>
 <div class="rail-items">
-<a href="#games">All games</a>
+<a href="#channels">Channels overview</a>
+<a href="#horizon-series">HorizoN</a>
+<a href="#new-clear-gaming">New Clear Gaming</a>
+<a href="#new-clear-reactions">New Clear Reactions</a>
+</div>
+</details>
+<details name="site-navigation">
+<summary aria-label="Other Games" data-section="games"><svg viewbox="0 0 24 24"><rect height="11" rx="4" width="18" x="3" y="7"></rect><path d="M8 10v5M5.5 12.5h5M16 11h.01M18 14h.01"></path></svg><span class="rail-label">Other Games</span></summary>
+<div class="rail-items">
+<a href="#games">Other games</a>
 <a href="#recreated">Recreated</a>
 <a href="#petal">Petal 2 the Meadow</a>
 <a href="#cupcake">Mystery Cupcake Maker</a>
 <a href="#axolotl">Axolotl Go!</a>
 <a href="#monster-truck">Monster Truck Go!</a>
 <a href="#eat-your-veggies">Eat Your Veggies</a>
-</div>
-</details>
-<details name="site-navigation">
-<summary aria-label="Channels" data-section="channels"><svg viewbox="0 0 24 24"><rect height="12" rx="2" width="18" x="3" y="5"></rect><path d="M8 21h8M12 17v4"></path></svg><span class="rail-label">Channels</span></summary>
-<div class="rail-items">
-<a href="#channels">Media overview</a>
-<a href="#new-clear-gaming">New Clear Gaming</a>
-<a href="#new-clear-reactions">New Clear Reactions</a>
-<a href="#horizon-series">HorizoN</a>
 </div>
 </details>
 <a aria-label="Community and support" href="#community"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.5-3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 11.5h6"/></svg><span class="rail-label">Community</span></a>
@@ -911,8 +927,50 @@ Your browser does not support embedded video.
 <div><h3>Follow the launch</h3><p>Be first to hear about Fate’s Passage news, previews and release plans.</p><a class="btn main" href="mailto:EventHorizon@EventHorizonStudios.com?subject=Fate%E2%80%99s%20Passage%20launch%20news">Get launch news</a></div>
 </div>
 </section>
+<section id="channels">
+<div class="head rv"><span class="mono">Channels</span><h2>Original series, live streaming <span class="grad">and reactions.</span></h2></div>
+<article class="horizon-feature rv" id="horizon-series" aria-labelledby="horizon-series-title">
+  <figure class="horizon-feature-visual">
+    <img src="assets/horizon-series-banner.webp" width="1600" height="900" loading="lazy" decoding="async" alt="HorizoN flying through a cyan and violet cosmic landscape beside the metallic HorizoN wordmark and It’s Weird Out Here tagline"/>
+  </figure>
+  <div class="horizon-feature-body">
+    <div class="horizon-feature-copy">
+      <div class="horizon-feature-kicker"><span class="mono">Original animated series</span><span class="tag horizon-series-status">Coming soon</span></div>
+      <h3 id="horizon-series-title">The universe is stranger than science fiction. <span>And I'm here to prove it.</span></h3>
+      <p>I'm HorizoN, your intergalactic tour guide to the bizarre, breathtaking, and downright unbelievable realities of our universe.</p>
+      <p>From strange planets and mysterious moons to monstrous black holes and distant galaxies, I uncover mind-bending space facts you probably never learned in school — through real science, cinematic adventures, and a little cosmic humor.</p>
+    </div>
+    <div class="horizon-feature-aside">
+      <p class="horizon-format">30 seconds. One incredible discovery. An infinite universe to explore.</p>
+      <p>Subscribe and join the adventure. 🚀</p>
+      <p class="horizon-series-signoff">Keep your eyes and mind open, traveler. It's weird out here!</p>
+      <p class="horizon-credit">An original series by Zero Horizon Studios.</p>
+    </div>
+  </div>
+</article>
+<div class="g2">
+<div class="card rv live-stream-card" id="new-clear-gaming"><div class="ico" aria-hidden="true">🎮</div><span class="mono stream-label">Live gameplay &amp; development</span><h3>New Clear Gaming</h3><p>Watch us play games and build them live. Join us for gameplay sessions and live looks at how Zero Horizon Studios makes its games and tools.</p>
+<div class="stream-platforms">
+<p>Multistreaming on</p>
+<ul aria-label="Streaming platforms">
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#ff4b51"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#b68aff"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>Twitch</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#68ef36"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg>Kick</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#f4f4fa"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</li>
+</ul>
+</div></div>
+<div class="card rv d1 live-stream-card" id="new-clear-reactions"><div class="ico">🎧</div><h3>New Clear Reactions</h3><p>Music, TV and comedy reactions. A separate home for entertainment, with its own voice.</p>
+<div class="stream-platforms">
+<p>Watch reactions on</p>
+<ul aria-label="Reaction platforms">
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#ff4b51"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5596ff"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</li>
+</ul>
+</div></div>
+</div>
+</section>
 <section id="games" style="padding-top:2rem">
-<div class="head rv"><span class="mono">Game library</span><h2>More games <span class="grad">from the studio.</span></h2></div>
+<div class="head rv"><span class="mono">Game library</span><h2>Other games <span class="grad">from the studio.</span></h2></div>
 <div class="more-games-grid">
 <article class="card rv portfolio-card" id="recreated">
 <div class="app-card-heading">
@@ -989,38 +1047,6 @@ Your browser does not support embedded video.
 </article>
 </div>
 </section>
-<section id="channels">
-<div class="head rv"><span class="mono">Media</span><h2>Live streaming, reactions <span class="grad">and original series.</span></h2></div>
-<div class="g2">
-<div class="card rv live-stream-card" id="new-clear-gaming"><div class="ico" aria-hidden="true">🎮</div><span class="mono stream-label">Live gameplay &amp; development</span><h3>New Clear Gaming</h3><p>Watch us play games and build them live. Join us for gameplay sessions and live looks at how Zero Horizon Studios makes its games and tools.</p>
-<div class="stream-platforms">
-<p>Multistreaming on</p>
-<ul aria-label="Streaming platforms">
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#ff4b51"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#b68aff"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>Twitch</li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#68ef36"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg>Kick</li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#f4f4fa"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</li>
-</ul>
-</div></div>
-<div class="card rv d1 live-stream-card" id="new-clear-reactions"><div class="ico">🎧</div><h3>New Clear Reactions</h3><p>Music, TV and comedy reactions. A separate home for entertainment, with its own voice.</p>
-<div class="stream-platforms">
-<p>Watch reactions on</p>
-<ul aria-label="Reaction platforms">
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#ff4b51"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="#5596ff"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</li>
-</ul>
-</div></div>
-<article class="card rv" id="horizon-series" aria-labelledby="horizon-series-title">
-  <div class="horizon-series-copy">
-    <span class="mono">Original animated series</span>
-    <h3 id="horizon-series-title" class="grad">HorizoN</h3>
-    <p>Explore the strangest real discoveries in space with HorizoN, from our solar system to the farthest reaches of the universe.</p>
-    <p class="horizon-series-signoff">Keep your eyes and mind open, traveler. It’s weird out here!</p>
-  </div>
-  <span class="tag horizon-series-status">Coming soon</span>
-</article>
-</div>
-</section>
 <section id="community">
 <div class="head rv"><h2>Community <span class="grad">and support.</span></h2></div>
 <div class="g2">
@@ -1051,8 +1077,8 @@ Your browser does not support embedded video.
 </section>
 <footer class="foot">
 <div><b>Zero Horizon Studios</b><p>Games, media, apps and custom software from an independent studio.</p></div>
-<div><h4>Studio</h4><a href="#studio">About</a><a href="#game">Fate’s Passage</a><a href="#games">More games</a><a href="#apps">Apps</a></div>
-<div><h4>Media</h4><a href="#channels">New Clear Gaming</a><a href="#channels">New Clear Reactions</a><a href="#horizon-series">HorizoN</a></div>
+<div><h4>Studio</h4><a href="#studio">About</a><a href="#game">Fate’s Passage</a><a href="#games">Other Games</a><a href="#apps">Apps</a></div>
+<div><h4>Channels</h4><a href="#horizon-series">HorizoN</a><a href="#new-clear-gaming">New Clear Gaming</a><a href="#new-clear-reactions">New Clear Reactions</a></div>
 <div><h4>Work with us</h4><a href="#build">Services</a><a href="mailto:EventHorizon@EventHorizonStudios.com">Email us</a><a href="#top">Back to top ↑</a></div>
 <div class="legal"><span>© 2026 Zero Horizon Studios. All rights reserved.</span><span>Games · Media · Apps · Software</span></div>
 </footer>
